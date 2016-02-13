@@ -1,7 +1,7 @@
 Usage : Copy the Markdown template in codeblock below and type your content in "contents"  
 
-    # Lab1 預報 
-    ### 題目
+    # Lab1 Preview Report 
+    ### Topics
     * Introduce Ubuntu, a Linux OS 
     * Introduce GCC toolchain 
     
@@ -18,8 +18,8 @@ Usage : Copy the Markdown template in codeblock below and type your content in "
      contents   
 
 Preview :
-# Lab1 預報
-### 題目
+# Lab1 Preview Report
+### Topics
 * Introduce Ubuntu, a Linux OS 
 * Introduce GCC toolchain 
 
