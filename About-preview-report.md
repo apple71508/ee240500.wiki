@@ -10,3 +10,4 @@ It is supposed to be "Lab# Preview Report".
 **2. Topics**  
 For each lab, there are some topics chosen for your preview report. And each topic has two part (see 3. and 4.), you should finish them.  
 **3. Introduction**  
+For the topic, write an introduction about the technology or background of it. 
