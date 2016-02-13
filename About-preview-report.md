@@ -8,6 +8,10 @@ For more detail and tutorial, please refer this PDF.
 **1. Wiki page name**  
 It is supposed to be "Lab# Preview Report".  
 **2. Topics**  
-For each lab, there are some topics chosen for your preview report. And each topic has two part (see 3. and 4.), you should finish them.  
+For each lab, there are some topics chosen for your preview report. And each topic has two parts (see 3. and 4.), you should finish them.  
 **3. Introduction**  
-For the topic, write an introduction about the technology or background of it. 
+For the topic, write an introduction about the technology or background of it.  
+**4. How or why we use it in the lab ?**  
+For the topic, write an explanation about how or why we use it in the lab.   
+
+You should go to this website for copying the template of the lab.   
