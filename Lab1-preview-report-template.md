@@ -15,9 +15,11 @@ Ubuntu是一個GUN/Linux的桌上型作業系統，由一個有名的Linux系統
 
 ### Introduce GCC toolchain
 * **Introduction**  
- contents 
+GCC是GNU Compiler Collection之縮寫，是一個由GNU基金會所主持的完全開源的綜合編譯器(Compiler)。支援C/C++、Fortran、Pascal、Objective-C、Java等語言。以前的原名是GNU C Compiler因為當時只支援C語言，隨著Unix家族的擴張功能也隨之增加，現在GCC已經是Linux及BSD家族的標準編譯器。知名科技公司蘋果電腦的Mac OS X作業系統也採用這個編譯器。   
+
 * **How or why we use it in the lab ?**  
- contents 
+Ubuntu的標準編譯器也是GCC，因此不論是在做自己的作業或者是project的時候都會不停地使用他來編譯程式。而這次的實驗會透過一個簡單的Helloworld範例來自己用GCC編譯一個Linux程式。   
+
 
 There is a markdown format template : 
 
