@@ -1,4 +1,25 @@
-Usage : Copy the Markdown template in codeblock below and type your content in "contents"  
+Example :
+# Lab1 Preview Report
+### Topics
+* Introduce Ubuntu, a Linux OS 
+* Introduce GCC toolchain 
+
+### Introduce Ubuntu, a Linux OS
+* **Introduction**  
+Ubuntu是一個GUN/Linux的桌上型作業系統，由一個有名的Linux系統框架Debian建立而成，目前仍有數個LTS (Long-term support)版本還在活躍當中且每兩年穩定推出新的LTS版本。近年來Ubuntu因應行動運算的科技趨勢，加強了行動平台的表現以增強跨平台的優勢，並在去年釋出了物聯網的相關套件及支援，大大地延長了該作業系統的壽命。   
+「Ubuntu」意思是「人性」、「我的存在是因為大家的存在」，這是非洲傳統的一種價值觀。以此為開發理念，Ubuntu的計畫理念強調易用性以及國際化，在語言支援方面在Linux distribution之中評價很高。Ubuntu的所有發行版都可以在官網免費下載，而若你的電腦配備無法運行Ubuntu的話，他也有提供不會吃太多效能的版本像是Lubuntu跟Xubuntu。   
+
+* **How or why we use it in the lab ?**  
+這門課程的其中一個教學目標即是讓我們熟悉GUN/Linux的開發環境，因此使用Ubuntu當作主要的工作站。而我覺得Ubuntu的圖形介面比其他的Linux distribution還來的友善精緻，這或許也是一個選擇的考量。   
+
+
+### Introduce GCC toolchain
+* **Introduction**  
+ contents 
+* **How or why we use it in the lab ?**  
+ contents 
+
+There is a markdown format template : 
 
     # Lab1 Preview Report 
     ### Topics
@@ -16,21 +37,3 @@ Usage : Copy the Markdown template in codeblock below and type your content in "
      contents 
     * **How or why we use it in the lab ?**  
      contents   
-
-Preview :
-# Lab1 Preview Report
-### Topics
-* Introduce Ubuntu, a Linux OS 
-* Introduce GCC toolchain 
-
-### Introduce Ubuntu, a Linux OS
-* **Introduction**  
- contents 
-* **How or why we use it in the lab ?**  
- contents 
-
-### Introduce GCC toolchain
-* **Introduction**  
- contents 
-* **How or why we use it in the lab ?**  
- contents 
